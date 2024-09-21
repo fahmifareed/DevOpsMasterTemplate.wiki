@@ -179,8 +179,5 @@ Step-by-step guides for setting up DevOps environments, tools, and practices fro
   - **Set up a CI/CD Pipeline from Scratch**: Guide on creating a CI/CD pipeline with Jenkins and Docker.
   - **Deploy a Production-Ready Kubernetes Cluster**: Full guide on deploying a production-grade Kubernetes cluster.
   
----
 
-### **Contributing**
-If you want to contribute to the repository, refer to the contributing guidelines in the `README.md`. Contributions are welcome in the form of tutorials, infrastructure automation scripts, pipeline templates, and more.
 
